@@ -24,11 +24,11 @@ This ensures the chatbot **only answers based on your document**, eliminating ha
 ┌─────────────────────────────────────────────────────────┐
 │                     Docker Network                       │
 │                                                          │
-│  ┌──────────────────────┐    ┌────────────────────────┐ │
-│  │      API Service      │    │   ChromaDB Service     │ │
-│  │  (FastAPI + uvicorn)  │───▶│  (Vector Database)     │ │
-│  │      Port: 8002       │    │      Port: 8001        │ │
-│  └──────────┬───────────┘    └────────────────────────┘ │
+│  ┌──────────────────────┐    ┌────────────────────────┐  │ 
+│  │      API Service     │    │   ChromaDB Service     │  │
+│  │  (FastAPI + uvicorn) │───▶│  (Vector Database)    │  |
+│  │      Port: 8002      │    │      Port: 8001        │  │
+│  └──────────┬───────────┘    └────────────────────────┘  │
 │             │                                            │
 └─────────────┼────────────────────────────────────────────┘
               │
